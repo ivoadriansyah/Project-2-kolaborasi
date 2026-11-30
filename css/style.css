@@ -278,8 +278,143 @@ button:hover {
   margin-top: 16px;
 }
 
+/* Link Kembali di App */
+.back-link {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 0.85rem;
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* Landing Page */
+.landing-container {
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+
+.hero-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 36px 24px;
+  text-align: center;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow);
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: var(--chip-bg);
+  color: var(--primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.hero-card h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.hero-subtitle {
+  color: var(--muted);
+  font-size: 0.98rem;
+  max-width: 460px;
+  margin: 0 auto 22px;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+}
+
+.btn-cta,
+.btn-link {
+  display: inline-block;
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-align: center;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-cta:hover,
+.btn-link:hover {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+}
+
+.landing-section {
+  margin-bottom: 20px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 14px;
+  font-size: 1.15rem;
+}
+
+.feature-grid {
+  gap: 12px;
+}
+
+.feature-card {
+  margin-bottom: 0;
+}
+
+.feature-icon {
+  font-size: 1.5rem;
+  margin-bottom: 6px;
+}
+
+.feature-card h3 {
+  font-size: 0.98rem;
+  margin-bottom: 4px;
+  color: var(--text);
+}
+
+.feature-card p {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.steps-list {
+  padding-left: 20px;
+  margin-bottom: 18px;
+  color: var(--text);
+  font-size: 0.92rem;
+}
+
+.steps-list li {
+  margin-bottom: 8px;
+}
+
+.landing-footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.82rem;
+  margin-top: 12px;
+}
+
 @media (max-width: 480px) {
   .grid-2 {
     grid-template-columns: 1fr;
+  }
+
+  .hero-card {
+    padding: 28px 18px;
   }
 }
